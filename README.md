@@ -1,4 +1,4 @@
-# Minimal reproducibe example for YouTrack issue xxx
+# Minimal reproducibe example for YouTrack issue CPP-50632
 
 Files attached:
 * [main.c](main.c) - C file with calls to built-in avr-gcc functions
